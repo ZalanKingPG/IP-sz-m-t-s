@@ -1,0 +1,50 @@
+
+	Maszk: 
+	Hálózat címe: 
+	1. unicast cím: 
+	Utolsó unicast cím: 
+	Szórási cím: 
+	Unicast címek maximális száma: 
+	
+192.168.0.0 /22
+15db alhálózat: 16 -> 4 bit az alhálózatok azonosítására
+
+"A" hálózat 
+	Maszk: 
+	Hálózat címe: 
+"B" hálózat 
+	Maszk: 
+	Hálózat 
+"C" hálózat
+	Maszk: 
+	Hálózat címe: 
+"D" hálózat
+	Maszk: 
+	Hálózat címe: 
+"E" hálózat
+	Maszk: 
+	Hálózat címe: 
+"F" hálózat 
+	Maszk: 
+	Hálózat címe: 
+"G" hálózat
+	Maszk: 
+	Hálózat címe: 
+"H" hálózat
+	Maszk: 
+	Hálózat címe:
+"I" hálózat 
+	Maszk: 
+	Hálózat címe:
+"J" hálózat 
+	Maszk: 
+	Hálózat címe: 
+"K" hálózat
+	Maszk: 
+	Hálózat címe: 
+"L" hálózat
+	Maszk: 
+	Hálózat címe: 
+"M" hálózat
+	Maszk: 
+	Hálózat címe: 
